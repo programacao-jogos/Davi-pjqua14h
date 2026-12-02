@@ -2,7 +2,7 @@ using Godot;
 
 public partial class Player : CharacterBody2D
 {
-    private const float Speed = 200.0f;
+    private const float Speed = 180.0f;
 
     public override void _Ready()
     {
